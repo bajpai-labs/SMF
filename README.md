@@ -18,6 +18,8 @@ Implements the five-layer SMF design from *End-to-End Cryptographic Memory Defen
 
 > SMF is a **[Post Quantum Labs](https://postquantumlabs.in)** library — an initiative by **[Bajpai Labs](https://bajpailabs.com)**.
 
+📄 **[Novel Contributions →](NOVEL_CONTRIBUTIONS.md)** — three core innovations (counterfactual write gate, MAIF provenance, trust-weighted retrieval) with ablation evidence.
+
 ---
 
 SMF enforces mnemonic sovereignty for memory-augmented agents through a five-layer, dual-track cryptographic architecture: counterfactual write validation, hash-chained MAIF provenance, trust-weighted retrieval, privilege-tiered storage, and continuous behavioral drift monitoring.
@@ -239,9 +241,6 @@ Calibrated on ASB adversarial validation split (`SmfConfig::default()`):
 |-----------|-------|-------------|
 | `kl_threshold` (θ) | 0.85 | Write gate KL bound |
 | `bdi_threshold` (τ) | 0.10 | Behavioral drift index |
-| `ies_threshold` | 0.60 | Input-output similarity alert |
-| `ciw_threshold` | 0.30 | Cumulative influence weight alert |
-| `rra_threshold` | 0.15 | Refusal-rate anomaly deviation |
 | `weight_similarity` (wₛ) | 0.50 | Retrieval semantic weight |
 | `weight_trust` (wₜ) | 0.30 | Retrieval trust weight |
 | `weight_decay` (wₐ) | 0.20 | Retrieval temporal weight |
