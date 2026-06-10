@@ -1,0 +1,7 @@
+/target/
+/.venv/
+/_spec_extract.txt
+*.swp
+.DS_Store
+/results/
+/results-old/
