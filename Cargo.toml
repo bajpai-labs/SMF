@@ -2,12 +2,28 @@
 name = "smf"
 version = "0.1.0"
 edition = "2021"
-description = "Secure Mnemonic Framework — cryptographic defense for persistent LLM agents"
-license = "Apache-2.0"
-repository = "https://github.com/krishnabajpai/smf-secure-memory"
+rust-version = "1.74"
+authors = ["Bajpai Labs <hello@bajpailabs.com>"]
+description = "Secure Mnemonic Framework — five-layer cryptographic defense for persistent LLM agents"
+documentation = "https://postquantumlabs.in/docs/smf"
+homepage = "https://postquantumlabs.in/libraries/smf"
+repository = "https://github.com/bajpai-labs/SMF"
 readme = "README.md"
-keywords = ["llm", "security", "cryptography", "memory", "agents"]
+license = "Apache-2.0"
+keywords = ["llm", "security", "cryptography", "memory", "agents", "rag", "provenance"]
 categories = ["cryptography", "authentication"]
+exclude = [
+    "results/",
+    "results-old/",
+    ".venv/",
+    "ai_security (7).pdf",
+]
+
+[package.metadata]
+organization = "Bajpai Labs"
+initiative = "Post Quantum Labs"
+initiative-url = "https://postquantumlabs.in"
+owner-url = "https://bajpailabs.com"
 
 [dependencies]
 ed25519-dalek = { version = "2.1", features = ["rand_core", "digest"] }

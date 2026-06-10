@@ -2,6 +2,13 @@
 //!
 //! Five-layer cryptographic defense architecture for persistent LLM agents.
 //!
+//! A [Post Quantum Labs](https://postquantumlabs.in) library — an initiative by
+//! [Bajpai Labs](https://bajpailabs.com).
+//!
+//! - **Library:** <https://postquantumlabs.in/libraries/smf>
+//! - **Documentation:** <https://postquantumlabs.in/docs/smf>
+//! - **Repository:** <https://github.com/bajpai-labs/SMF>
+//!
 //! # Architecture
 //!
 //! - **MAG** (Mutable Active Graph): Directed multigraph over entity embeddings
